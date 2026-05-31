@@ -1,4 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borcelle Studio</title>
+    
+    <!-- Tailwind CSS CDN Integration for Live Deployment -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#FCFBFA] text-stone-900 font-sans antialiased">
 
+    <!-- Top Info Menu Panel Trigger Layout -->
+    <div id="info-panel" class="hidden fixed top-0 left-0 w-full bg-black text-white p-8 z-50 transform -translate-y-full transition-transform duration-500 flex-col justify-between border-b border-stone-800">
+        <div class="max-w-7xl mx-auto w-full space-y-8">
+            <div class="flex justify-between items-center border-b border-stone-800 pb-4">
                 <span class="font-serif text-2xl tracking-[0.2em] text-white uppercase">BORCELLE STUDIO</span>
                 <button onclick="toggleInfoPanel()" class="text-stone-400 hover:text-[#B89047] text-sm tracking-widest font-bold">CLOSE ×</button>
             </div>
@@ -281,7 +296,7 @@
         </div>  
     </div>  
 
-    <!-- Brand-Cloned Footer Interface (Cloned from reference layout 1000309667.jpg) -->
+    <!-- Footer Interface -->
     <footer class="bg-black text-stone-400 py-16 px-6 font-sans border-t border-stone-900">  
         <div class="max-w-7xl mx-auto flex flex-col space-y-12">
             
@@ -389,7 +404,9 @@
         }  
 
         function updateCartUI() {  
-            document.getElementById('cart-counter').innerText = cart.length;  
+            const counterElement = document.getElementById('cart-counter');
+            if(counterElement) counterElement.innerText = cart.length;  
+            
             const container = document.getElementById('cart-items-container');  
             let subtotal = 0;  
 
@@ -445,5 +462,3 @@
     </script>  
 </body>  
 </html>
-
-On Sun, May 31, 2026 at 10:09 AM Moeez Gujjar <dawlara573@gmail.com> wrote:
